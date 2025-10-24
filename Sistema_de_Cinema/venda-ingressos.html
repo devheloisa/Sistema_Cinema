@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Venda de Ingressos • CineTrack</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary bg-dark" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a href="./index.html" class="navbar-brand">
+                <img src="./img/icon_movie.svg" alt="" class="d-inline-block align-text-top">
+                CineTrack
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Alternar navegação">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a href="./cadastro-filmes.html" class="nav-link">Cadastro de Filmes</a></li>
+                    <li class="nav-item"><a href="./cadastro-salas.html" class="nav-link">Cadastro de Salas</a></li>
+                    <li class="nav-item"><a href="./cadastro-sessoes.html" class="nav-link">Cadastro de Sessões</a></li>
+                    <li class="nav-item"><a href="./sessoes.html" class="nav-link">Sessões Disponíveis</a></li>
+                    <li class="nav-item"><a href="./venda-ingressos.html" class="nav-link">Venda de Ingressos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <h2>Venda de Ingressos</h2>
+        <hr>
+
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-10 col-lg-8">
+
+                <div class="form-floating mb-3">
+                    <select id="idSessao" class="form-select">
+                        <option selected disabled>Selecione a sessão</option>
+                    </select>
+                    <label for="idSessao">Sessão</label>
+                </div>
+
+                <div class="form-floating mb-3">
+                    <input type="text" id="idCliente" class="form-control" placeholder="Nome do Cliente">
+                    <label for="idCliente">Nome do Cliente</label>
+                </div>
+
+                <div class="form-floating mb-3">
+                    <input type="text" id="idCPF" class="form-control" placeholder="CPF">
+                    <label for="idCPF">CPF</label>
+                </div>
+
+                <div class="form-floating mb-3">
+                    <input type="text" id="idAssento" class="form-control" placeholder="Assento (ex: A10)">
+                    <label for="idAssento">Assento (ex: A10)</label>
+                </div>
+
+                <div class="form-floating mb-3">
+                    <select id="idPagamento" class="form-select">
+                        <option selected>Cartão</option>
+                        <option>Pix</option>
+                        <option>Dinheiro</option>
+                    </select>
+                    <label for="idPagamento">Tipo de Pagamento</label>
+                </div>
+
+                <div class="d-grid gap-2">
+                    <button class="btn btn-primary" onclick="salvarIngresso(event)">Confirmar Venda</button>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <script src="./js.cinema/cinema.js"></script>
+    <script src="./js/bootstrap.min.js"></script>
+</body>
+
+</html>
